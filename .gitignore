@@ -1,0 +1,15 @@
+runlocal-evaluation.bat
+runlocal-onboarding.bat
+runlocal-front.bat
+
+ms-onboarding/package-lock.json
+ms-evaluation/package-lock.json
+front-policy/package-lock.json
+
+ms-onboarding/node_modules
+ms-evaluation/node_modules
+front-policy/node_modules
+
+ms-onboarding/dist
+ms-evaluation/dist
+front-policy/dist
